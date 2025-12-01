@@ -1,0 +1,26 @@
+.recipes {
+  padding: 90px 0;
+
+  @media (max-width: 700px) {
+    padding: 40px 0;
+  }
+
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    max-width: 1216px;
+  }
+
+  &__title {
+    font-weight: 500;
+    font-size: clamp(1.5rem, 8vw, 3.75rem);
+    line-height: 130%;
+    margin: 0 0 70px;
+    max-width: 917px;
+
+    &::first-letter {
+      text-transform: capitalize;
+    }
+  }
+}

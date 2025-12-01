@@ -1,0 +1,32 @@
+.recipes-block {
+  display: grid;
+  grid-template-columns: 495px 1fr 495px;
+  gap: 30px 21px;
+
+  @media (max-width: 1100px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (max-width: 700px) {
+    grid-template-columns: 1fr;
+  }
+
+  &__item {
+
+    &:nth-child(1) {
+      grid-column: span 2;
+
+      @media (max-width: 700px) {
+        grid-column: unset;
+      }
+    }
+
+    &:nth-child(4) {
+      grid-column: span 2;
+
+      @media (max-width: 700px) {
+        grid-column: unset;
+      }
+    }
+  }
+}

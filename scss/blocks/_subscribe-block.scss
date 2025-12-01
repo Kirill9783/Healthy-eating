@@ -1,0 +1,23 @@
+.subscribe-block {
+  padding: 48px 24px;
+  background-image: $color-btn-orange;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  &__text {
+    color: $color-white;
+    font-family: $ff-quicksand;
+    font-weight: 400;
+    font-size: 1.25rem;
+    line-height: 130%;
+    text-align: center;
+    margin: 0 0 20px;
+
+    &:first-letter {
+      text-transform: capitalize;
+    }
+  }
+}

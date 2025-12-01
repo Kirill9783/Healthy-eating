@@ -1,0 +1,55 @@
+.trainer-card {
+  padding: 24px 24px 3px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+
+  &__title {
+    font-family: $ff-quicksand;
+    font-weight: 300;
+    font-size: clamp(1rem, 2vw, 1.4375rem);
+    line-height: 130%;
+    margin: 0 0 16px;
+  }
+
+  &__describe {
+    font-family: $ff-quicksand;
+    font-weight: 300;
+    font-size: clamp(0.8rem, 2vw, 1.0625rem);
+    line-height: 130%;
+    margin: 0;
+  }
+
+  &__ic {
+    text-align: center;
+    margin: 0;
+  }
+
+  &__icon {
+    width: 210px;
+    height: 236px;
+  }
+
+  &__img {
+    margin: 0 auto;
+
+    @media (max-width: 1100px) {
+      width: 50%;
+    }
+    
+    @media (max-width: 910px) {
+      width: clamp(50px, 17vw, 150px);
+    }
+  }
+
+  &--black {
+    background-color: $color-night-rider;
+    border-radius: 20px;
+
+    .trainer-card__title,
+    .trainer-card__describe {
+      color: $color-white;
+    }
+  }
+}

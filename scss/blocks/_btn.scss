@@ -1,0 +1,82 @@
+.btn {
+  border: none;
+  padding: 24px;
+  cursor: pointer;
+  background-color: transparent;
+  font-family: $ff-inter;
+  font-size: 1.25rem;
+  line-height: 130%;
+  width: 320px;
+  border-radius: 12px;
+  outline: none;
+  transition: opacity $transition-300;
+
+  &::first-letter {
+    text-transform: capitalize;
+  }
+
+  &:hover,
+  &:focus-visible {
+    opacity: 0.8;
+  }
+
+  &--orange {
+    background-image: $color-btn-orange;
+    color: $color-white;
+
+    @media (max-width: 1000px) {
+      width: 280px;
+    }
+
+    @media (max-width: 800px) {
+      width: 210px;
+      font-size: 1rem;
+      padding: 15px;
+    }
+  }
+
+  &--subscribe,
+  &--chocolate,
+  &--orange-tariff {
+    padding: 22px 0 26px;
+    text-align: center;
+    background-color: $color-white;
+
+    @media (max-width: 1350px) {
+      padding: 15px;
+      width: 100%;
+    }
+
+    @media (max-width: 915px) {
+      padding: 10px;
+      font-size: 1rem;
+    }
+
+    @media (max-width: 750px) {
+      font-size: 0.7rem;
+    }
+
+    @media (max-width: 650px) {
+      font-size: 0.9rem;
+    }
+  }
+
+  &--chocolate {
+    background-color: $color-chocolate;
+    color: $color-white;
+  }
+
+  &--orange-tariff {
+    background-image: $color-btn-orange;
+    color: $color-white;
+  }
+
+  &--sub {
+    padding: 13px;
+    font-family: $ff-inter;
+    color: $color-white;
+    font-size: 1.125rem;
+    background-color: $color-night-rider;
+    width: 241px;
+  }
+}

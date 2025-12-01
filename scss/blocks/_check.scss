@@ -1,0 +1,66 @@
+.check {
+  margin: 110px 0 0;
+  background-image: $color-scatter;
+
+  &__wrapper {
+    display: flex;
+    margin: 0 auto;
+    max-width: 1216px;
+    padding: 90px 0 110px;
+    gap: 10px;
+  }
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 709px;
+
+    @media (max-width: 1270px) {
+      max-width: 100%;
+    }
+
+    &-title {
+      font-size: clamp(1.5rem, 8vw, 3.75rem);
+      font-weight: 500;
+      line-height: 130%;
+      color: $color-white;
+      margin: 0 0 40px;
+
+      @media (max-width: 1270px) {
+        text-align: center;
+      }
+
+      &:first-letter {
+        text-transform: capitalize;
+      }
+    }
+
+    &-block {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin: 0 0 30px;
+      color: $color-white;
+
+      p {
+        margin: 0;
+        font-family: $ff-inter;
+        font-size: 1.25rem;
+        line-height: 130%;
+      }
+    }
+
+    &-form {
+
+      @media (max-width: 1270px) {
+        margin: 0 auto;
+      }
+    }
+  }
+
+  &__blocks {
+    position: relative;
+    width: 497px;
+  }
+}

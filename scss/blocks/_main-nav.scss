@@ -1,0 +1,59 @@
+.main-nav {
+
+  &__list {
+    display: flex;
+    gap: 15px 60px;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    @media (max-width: 1170px) {
+      gap: 15px 40px;
+    }
+
+    @media (max-width: 1090px) {
+      gap: 15px 30px;
+    }
+
+    @media (max-width: 1005px) {
+      gap: 15px;
+    }
+  }
+
+  &__link {
+    display: block;
+    font-family: $ff-quicksand;
+    color: $color-nero;
+    font-size: 1.0625rem;
+    line-height: 100%;
+    transition: color $transition-300;
+    outline: none;
+
+    &::first-letter {
+      text-transform: capitalize;
+    }
+
+    &:hover,
+    &:focus-visible {
+      color: $color-coral;
+    }
+  }
+
+  &--footer {
+    .main-nav__link {
+      color: $color-white;
+
+      &:hover,
+      &:focus-visible {
+        color: $color-coral;
+      }
+    }
+
+    .main-nav__list {
+
+      @media (max-width: 650px) {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+  }
+}

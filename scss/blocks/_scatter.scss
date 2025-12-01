@@ -1,0 +1,146 @@
+.scatter {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  @media (max-width: 1670px) {
+    gap: 10px;
+  }
+
+  @media (max-width: 660px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  &__item {
+    position: absolute;
+
+    @media (max-width: 1670px) {
+      position: static;
+    }
+
+    &:nth-child(1) {
+      transform: rotate(-20deg);
+      top: 94px;
+      left: 27px;
+
+      @media (max-width: 1670px) {
+        transform: unset;
+      }
+    }
+
+    &:nth-child(2) {
+      transform: rotate(37deg);
+      top: 57px;
+      left: 182px;
+
+      @media (max-width: 1670px) {
+        transform: unset;
+      }
+    }
+
+    &:nth-child(3) {
+      transform: rotate(26deg);
+      top: 86px;
+      right: 65px;
+
+      @media (max-width: 1670px) {
+        transform: unset;
+      }
+    }
+
+    &:nth-child(4) {
+      left: 0;
+      bottom: 0;
+
+      @media (max-width: 1670px) {
+        transform: unset;
+      }
+    }
+
+    &:nth-child(5) {
+      transform: rotate(16deg);
+      left: 184px;
+      bottom: 30px;
+
+      @media (max-width: 1670px) {
+        transform: unset;
+      }
+    }
+
+    &:nth-child(6) {
+      bottom: 0;
+      right: 45px;
+
+      @media (max-width: 1670px) {
+        transform: unset;
+      }
+    }
+  }
+
+  &__text {
+    position: relative;
+    padding: 20px;
+    width: 182px;
+    text-align: center;
+    border-radius: 12px;
+    margin: 0;
+    background-color: $color-white;
+    color: $color-nero;
+    font-family: $ff-quicksand;
+    font-size: 1.25rem;
+    line-height: 100%;
+
+    @media (max-width: 1670px) {
+      width: 100%;
+    }
+
+    @media (max-width: 660px) {
+      padding: 10px;
+    }
+
+    &::after {
+      content: "";
+      width: 186px;
+      height: 64px;
+      background-image: $color-btn-orange;
+      position: absolute;
+      top: -2px;
+      left: -2px;
+      border-radius: 12px;
+      z-index: -1;
+
+      @media (max-width: 1670px) {
+        width: 101%;
+      }
+
+      @media (max-width: 1300px) {
+        width: 101.4%;
+      }
+
+      @media (max-width: 1000px) {
+        width: 102%;
+      }
+
+      @media (max-width: 660px) {
+        height: 111%;
+      }
+    }
+
+    &::first-letter {
+      text-transform: capitalize;
+    }
+
+    &--fon {
+      color: $color-white;
+      background-image: $color-scatter;
+      width: 186px;
+
+      @media (max-width: 1670px) {
+        width: 100%;
+      }
+
+      &::after {
+        display: none;
+      }
+    }
+  }
+}

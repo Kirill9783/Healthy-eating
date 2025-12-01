@@ -1,0 +1,37 @@
+.social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+
+  &__link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 25px;
+    height: 25px;
+    position: relative;
+    outline: none;
+    color: $color-white;
+    transition: color $transition-300;
+
+    &::after {
+      content: "";
+      position: absolute;
+      width: 40px;
+      height: 40px;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    &:hover,
+    &:focus-visible {
+      color: $color-coral;
+    }
+  }
+
+  &__icon {
+    width: 25px;
+    height: 25px;
+  }
+}

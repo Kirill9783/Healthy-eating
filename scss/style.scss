@@ -1,0 +1,40 @@
+/* Global */
+/* ------------------------------------ */
+//@import "global/_fonts";
+@import "global/_normalize";
+@import "global/_variables";
+@import "global/_mixins";
+@import "global/_reboot";
+@import "global/_container";
+@import "global/_visually-hidden";
+
+/* Blocks */
+/* ------------------------------------ */
+@import "blocks/_header";
+@import "blocks/_main-nav";
+@import "blocks/_hero";
+@import "blocks/_btn";
+@import "blocks/_mobile-nav";
+@import "blocks/_healthy";
+@import "blocks/_scatter";
+@import "blocks/_useful";
+@import "blocks/_subscribe";
+@import "blocks/_images-block";
+@import "blocks/_advice";
+@import "blocks/_start";
+@import "blocks/_advices";
+@import "blocks/_recipes";
+@import "blocks/_recipes-block";
+@import "blocks/_recipes-card";
+@import "blocks/_trainer";
+@import "blocks/_trainer-block";
+@import "blocks/_trainer-card";
+@import "blocks/_subscribe-block";
+@import "blocks/_check";
+@import "blocks/_custom-input";
+@import "blocks/_blocks";
+@import "blocks/_footer";
+@import "blocks/_social";
+@import "blocks/_tariffs";
+@import "blocks/_tariffs-block";
+@import "blocks/_tariffs-card";

@@ -1,0 +1,19 @@
+.tariffs {
+  padding: 90px 0 110px;
+
+  &__wrapper {
+    max-width: 1217px;
+    margin: 0 auto;
+  }
+
+  &__title {
+    font-weight: 500;
+    font-size: clamp(1.5rem, 8vw, 3.75rem);
+    line-height: 130%;
+    margin: 0 0 70px;
+
+    &::first-letter {
+      text-transform: capitalize;
+    }
+  }
+}

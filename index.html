@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="Описание">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&display=swap"
+          rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" defer src="js/index.js"></script>
+    <title>Здоровое питание</title>
+</head>
+<body>
+<header class="header">
+    <div class="container">
+        <div class="header__wrapper">
+            <svg class="header__icon" width="277" height="112" aria-hidden="true">
+                <use xlink:href="images/sprite.svg#logo-icon"></use>
+            </svg>
+            <div class="header__main-nav main-nav">
+                <ul class="main-nav__list">
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="#" aria-label="Советы">
+                            советы
+                        </a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="#" aria-label="Рецепты">
+                            рецепты
+                        </a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="#" aria-label="Индивидуальный подход">
+                            индивидуальный подход
+                        </a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="#" aria-label="Шаблоны">
+                            шаблоны
+                        </a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a class="main-nav__link" href="#" aria-label="Ценности">
+                            ценности
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="header__mobile-nav mobile-nav">
+                <a class="mobile-nav__link mobile-nav__link--main" href="#">
+                    Меню
+                    <svg class="mobile-nav__icon" width="15" height="10" aria-hidden="true">
+                        <use xlink:href="images/sprite.svg#arrow-icon"></use>
+                    </svg>
+                </a>
+                <ul class="mobile-nav__list">
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="#">Советы</a>
+                    </li>
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="#">Рецепты</a>
+                    </li>
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="#">Индивидуальный подход</a>
+                    </li>
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="#">Шаблоны</a>
+                    </li>
+                    <li class="mobile-nav__item">
+                        <a class="mobile-nav__link" href="#">Ценности</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</header>
+<main>
+    <section class="hero">
+        <div class="container">
+            <div class="hero__wrapper">
+                <div class="hero__circle hero__circle--small"></div>
+                <div class="hero__circle hero__circle--big"></div>
+                <div class="hero__fon">
+                    <img class="hero__fon-img" src="images/hero/hero-fon-img.png" width="1049" height="843"
+                         alt="Фрукты">
+                </div>
+                <div class="hero__left">
+                    <h1 class="hero__title">
+                        <span class="hero__title-text">
+                            сбалансированное &amp;&nbsp;здоровое
+                        </span>
+                        <span class="hero__title-text">
+                            питание дома
+                        </span>
+                    </h1>
+                    <button class="hero__btn btn btn--orange">
+                        оформить подписку
+                    </button>
+                </div>
+                <div class="hero__right">
+                    <picture>
+                        <source type="image/webp"
+                                srcset="images/dishes/sunny-side-up-egg-img.webp 1x, images/dishes/sunny-side-up-egg-img@2x.webp 2x">
+                        <img class="hero__img" src="images/dishes/sunny-side-up-egg-img.png"
+                             srcset="images/dishes/sunny-side-up-egg-img@2x.png 2x"
+                             width="795" height="754"
+                             alt="Яичница глазунья">
+                    </picture>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="healthy">
+        <div class="container">
+            <div class="healthy__wrapper">
+                <h2 class="healthy__title">Что такое здоровое питание?</h2>
+                <ul class="healthy__list">
+                    <li class="healthy__item">
+                        <ul class="healthy__scatter scatter">
+                            <li class="scatter__item">
+                                <p class="scatter__text">
+                                    разнообразие
+                                </p>
+                            </li>
+                            <li class="scatter__item">
+                                <p class="scatter__text">
+                                    регулярное
+                                </p>
+                            </li>
+                            <li class="scatter__item">
+                                <p class="scatter__text scatter__text--fon">
+                                    натуральное
+                                </p>
+                            </li>
+                            <li class="scatter__item">
+                                <p class="scatter__text scatter__text--fon">
+                                    умеренность
+                                </p>
+                            </li>
+                            <li class="scatter__item">
+                                <p class="scatter__text">
+                                    баланс
+                                </p>
+                            </li>
+                            <li class="scatter__item">
+                                <p class="scatter__text">
+                                    вкус
+                                </p>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="healthy__item">
+                        <picture>
+                            <source type="image/webp"
+                                    srcset="images/healthy/healthy-img.webp 1x, images/healthy/healthy-img@2x.webp 2x">
+                            <img class="healthy__img" src="images/healthy/healthy-img.png"
+                                 srcset="images/healthy/healthy-img@2x.png 2x"
+                                 width="950" height="990"
+                                 alt="Полезное ассорти">
+                        </picture>
+                    </li>
+                    <li class="healthy__item">
+                        <ul class="healthy__useful useful">
+                            <li class="useful__item">
+                                <div class="useful__card useful__card--fon useful__card--green">
+                                    <h3 class="useful__title">белки</h3>
+                                    <ul class="useful__description-list">
+                                        <li class="useful__description-item">
+                                            <span class="useful__description-text">рост и&nbsp;регенерацию мышц</span>
+                                        </li>
+                                        <li class="useful__description-item">
+                                            <span class="useful__description-text">синтез антител</span>
+                                        </li>
+                                        <li class="useful__description-item">
+                                            <span class="useful__description-text">Являются источником аминокислот</span>
+                                        </li>
+                                        <li class="useful__description-item">
+                                            <span class="useful__description-text">Способствуют насыщению</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="useful__item">
+                                <div class="useful__card">
+                                    <h3 class="useful__title">витамины</h3>
+                                    <ul class="useful__description-list">
+                                        <li class="useful__description-item">
+                                            <span class="useful__description-text">укрепляет иммунитет</span>
+                                        </li>
+                                        <li class="useful__description-item">
+                                            <span class="useful__description-text">поддерживает усвоение кальция</span>
+                                        </li>
+                                        <li class="useful__description-item">
+                                            <span class="useful__description-text">защищают клетки от&nbsp;свободных радикалов</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="useful__item">
+                                <div class="useful__card useful__card--fon useful__card--orange">
+                                    <h3 class="useful__title">жиры</h3>
+                                    <ul class="useful__description-list">
+                                        <li class="useful__description-item">
+                                            <span class="useful__description-text">рост клеток и&nbsp;заживление ран</span>
+                                        </li>
+                                        <li class="useful__description-item">
+                                            <span class="useful__description-text">улучшают всасывание витаминов</span>
+                                        </li>
+                                        <li class="useful__description-item">
+                                            <span class="useful__description-text">Являются источником аминокислот</span>
+                                        </li>
+                                        <li class="useful__description-item">
+                                            <span class="useful__description-text">Снижает воспаление, поддерживают здоровье кожи</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="useful__item">
+                                <div class="useful__card">
+                                    <h3 class="useful__title">углеводы</h3>
+                                    <ul class="useful__description-list">
+                                        <li class="useful__description-item">
+                                            <span class="useful__description-text">продолжительная энергия</span>
+                                        </li>
+                                        <li class="useful__description-item">
+                                            <span class="useful__description-text">нормализует перистальтику</span>
+                                        </li>
+                                        <li class="useful__description-item">
+                                            <span class="useful__description-text">Помогает регулировать вес</span>
+                                        </li>
+                                        <li class="useful__description-item">
+                                            <span class="useful__description-text">Способствуют насыщению</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section class="subscribe">
+        <div class="container">
+            <div class="subscribe__wrapper">
+                <div class="subscribe__info">
+                    <h2 class="subscribe__title">скорее подпишись </h2>
+                    <div class="subscribe__text-block">
+                        <p class="subscribe__text">
+                            Оформи подписку прямо сейчас и&nbsp;открой доступ к&nbsp;более чем 100 эксклюзивным
+                            рецептам,
+                            которые недоступны на&nbsp;бесплатном тарифе!
+                        </p>
+                        <p class="subscribe__text">
+                            Открой для себя новые вкусы, кулинарные техники и&nbsp;вдохновение для каждого дня.
+                        </p>
+                    </div>
+                    <button class="btn btn--subscribe">оформить подписку</button>
+                </div>
+                <ul class="subscribe__images images-block">
+                    <li class="images-block__item">
+                        <img class="images-block__img" src="images/subscribe/img1.png" width="186" height="200"
+                             alt="Изображение блюда">
+                    </li>
+                    <li class="images-block__item">
+                        <img class="images-block__img" src="images/subscribe/img2.png" width="289" height="110"
+                             alt="Изображение блюда">
+                    </li>
+                    <li class="images-block__item">
+                        <img class="images-block__img" src="images/subscribe/img3.png" width="186" height="200"
+                             alt="Изображение блюда">
+                    </li>
+                    <li class="images-block__item">
+                        <img class="images-block__img" src="images/subscribe/img4.png" width="186" height="255"
+                             alt="Изображение блюда">
+                    </li>
+                    <li class="images-block__item">
+                        <img class="images-block__img" src="images/subscribe/img5.png" width="289" height="290"
+                             alt="Изображение блюда">
+                    </li>
+                    <li class="images-block__item">
+                        <img class="images-block__img" src="images/subscribe/img6.png" width="186" height="255"
+                             alt="Изображение блюда">
+                    </li>
+                    <li class="images-block__item">
+                        <img class="images-block__img" src="images/subscribe/img7.png" width="186" height="87"
+                             alt="Изображение блюда">
+                    </li>
+                    <li class="images-block__item">
+                        <img class="images-block__img" src="images/subscribe/img8.png" width="289" height="142"
+                             alt="Изображение блюда">
+                    </li>
+                    <li class="images-block__item">
+                        <img class="images-block__img" src="images/subscribe/img9.png" width="186" height="87"
+                             alt="Изображение блюда">
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section class="advice">
+        <div class="container">
+            <div class="advice__wrapper">
+                <ul class="advice__images">
+                    <li class="advice__images-item">
+                        <picture>
+                            <source type="image/webp"
+                                    srcset="images/advice/advice-top.webp 1x, images/advice/advice-top@2x.webp 2x">
+                            <img class="advice__img" src="images/advice/advice-top.png"
+                                 srcset="images/advice/advice-top@2x.png 2x"
+                                 width="495" height="570"
+                                 alt="Пара готовит еду">
+                        </picture>
+                    </li>
+                    <li class="advice__images-item">
+                        <picture>
+                            <source type="image/webp"
+                                    srcset="images/advice/advice-left.webp 1x, images/advice/advice-left@2x.webp 2x">
+                            <img class="advice__img" src="images/advice/advice-left.png"
+                                 srcset="images/advice/advice-left@2x.png 2x"
+                                 width="289" height="236"
+                                 alt="Пара готовит еду">
+                        </picture>
+                    </li>
+                    <li class="advice__images-item">
+                        <picture>
+                            <source type="image/webp"
+                                    srcset="images/advice/advice-right.webp 1x, images/advice/advice-right@2x.webp 2x">
+                            <img class="advice__img" src="images/advice/advice-right.png"
+                                 srcset="images/advice/advice-right@2x.png 2x"
+                                 width="186" height="236"
+                                 alt="Пара готовит еду">
+                        </picture>
+                    </li>
+                </ul>
+                <div class="advice__inner">
+                    <h2 class="advice__title">простые советы для старта</h2>
+                    <div class="advice__text-block">
+                        <p class="advice__text">
+                            Начать путь к&nbsp;здоровому питанию можно с&nbsp;простых шагов. Постарайтесь заменить
+                            сладкие напитки чистой водой и&nbsp;добавить в&nbsp;рацион больше овощей и&nbsp;фруктов.
+                            кушайте медленнее и&nbsp;прислушивайтесь к&nbsp;чувству насыщения&nbsp;&mdash; это помогает
+                            избежать переедания.
+                        </p>
+                        <p class="advice__text">
+                            Планируйте приёмы пищи заранее, чтобы реже прибегать к&nbsp;фастфуду. Старайтесь готовить
+                            дома&nbsp;&mdash; так вы&nbsp;точно будете знать, что именно едите. Главное&nbsp;&mdash;
+                            двигаться постепенно и&nbsp;не&nbsp;стремиться к&nbsp;идеалу сразу.
+                        </p>
+                    </div>
+                    <ul class="advice__advices advices">
+                        <li class="advices__item">
+                            <p class="advices__text advices__text--orange">
+                                Планируйте приёмы пищи заранее
+                            </p>
+                        </li>
+                        <li class="advices__item">
+                            <p class="advices__text advices__text--green">
+                                Пейте достаточно воды
+                            </p>
+                        </li>
+                        <li class="advices__item">
+                            <p class="advices__text advices__text--green">
+                                Соблюдайте режим питания
+                            </p>
+                        </li>
+                        <li class="advices__item">
+                            <p class="advices__text advices__text--orange">
+                                Ограничьте добавленный сахар
+                            </p>
+                        </li>
+                        <li class="advices__item">
+                            <p class="advices__text advices__text--green">
+                                Добавляйте овощи и&nbsp;фрукты в&nbsp;каждый приём пищи
+                            </p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="start">
+        <div class="container">
+            <div class="start__wrapper">
+                <img class="start__img" src="images/start/start.jpg" srcset="images/start/start@2x.jpg 2x" width="1920"
+                     height="1100" alt="">
+                <h2 class="start__title">
+                    <span class="start__title-text">начинай</span>
+                    <span class="start__title-text">прямо</span>
+                    <span class="start__title-text">сейчас</span>
+                </h2>
+            </div>
+        </div>
+    </section>
+    <section class="recipes">
+        <div class="container">
+            <div class="recipes__wrapper">
+                <h2 class="recipes__title">вкусные и&nbsp;полезные рецепты на&nbsp;каждый день</h2>
+                <ul class="recipes__list recipes-block">
+                    <li class="recipes-block__item">
+                        <div class="recipes-card">
+                            <img class="recipes-card__img" src="images/recipes/breakfast.jpg" width="1024" height="1024"
+                                 alt="Завтраки">
+                            <div class="recipes-card__top">
+                                <h3 class="recipes-card__title">завтраки</h3>
+                                <a class="recipes-card__link" href="#" aria-label="Ссылка на все завтраки">
+                                    <svg class="recipes-card__icon" width="16" height="11" aria-hidden="true">
+                                        <use xlink:href="images/sprite.svg#arrow-icon-long"></use>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="recipes-block__item">
+                        <div class="recipes-card">
+                            <img class="recipes-card__img" src="images/recipes/dinner.jpg" width="1024" height="1024"
+                                 alt="Обеды">
+                            <div class="recipes-card__top">
+                                <h3 class="recipes-card__title">обеды</h3>
+                                <a class="recipes-card__link" href="#" aria-label="Ссылка на все обеды">
+                                    <svg class="recipes-card__icon" width="16" height="11" aria-hidden="true">
+                                        <use xlink:href="images/sprite.svg#arrow-icon-long"></use>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="recipes-block__item">
+                        <div class="recipes-card">
+                            <img class="recipes-card__img" src="images/recipes/supper.jpg" width="1024" height="1024"
+                                 alt="Ужины">
+                            <div class="recipes-card__top">
+                                <h3 class="recipes-card__title">ужины</h3>
+                                <a class="recipes-card__link" href="#" aria-label="Ссылка на все ужины">
+                                    <svg class="recipes-card__icon" width="16" height="11" aria-hidden="true">
+                                        <use xlink:href="images/sprite.svg#arrow-icon-long"></use>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="recipes-block__item">
+                        <div class="recipes-card">
+                            <img class="recipes-card__img" src="images/recipes/smoothie.jpg" width="1024" height="1024"
+                                 alt="Смузи">
+                            <div class="recipes-card__top">
+                                <h3 class="recipes-card__title">смузи</h3>
+                                <a class="recipes-card__link" href="#" aria-label="Ссылка на все смузи">
+                                    <svg class="recipes-card__icon" width="16" height="11" aria-hidden="true">
+                                        <use xlink:href="images/sprite.svg#arrow-icon-long"></use>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section class="trainer">
+        <div class="container">
+            <div class="trainer__wrapper">
+                <h2 class="trainer__title">Индивидуальный подход: Онлайн-поддержка тренера</h2>
+                <ul class="trainer__list trainer-block">
+                    <li class="trainer-block__item">
+                        <div class="trainer-card">
+                            <h3 class="trainer-card__title">Поддержка сообщества единомышленников</h3>
+                            <p class="trainer-card__describe">
+                                Вы&nbsp;становитесь частью закрытого клуба, где каждый разделяет ваши цели. Общайтесь,
+                                делитесь успехами, получайте советы и&nbsp;находите мотивацию.
+                            </p>
+                            <img class="trainer-card__img" src="images/trainer/mess.png" width="200" height="236"
+                                 alt="Поддержка">
+                        </div>
+                    </li>
+                    <li class="trainer-block__item">
+                        <div class="trainer-card trainer-card--black">
+                            <h3 class="trainer-card__title">Экономия времени</h3>
+                            <p class="trainer-card__describe">
+                                Программа и&nbsp;материалы структурированы так, чтобы вы&nbsp;получали максимум пользы
+                                за&nbsp;малое время.
+                            </p>
+                            <img class="trainer-card__img" src="images/trainer/clock.png" width="145" height="218"
+                                 alt="Экономия времени">
+                        </div>
+                    </li>
+                    <li class="trainer-block__item">
+                        <div class="trainer-card">
+                            <h3 class="trainer-card__title">Формирование устойчивых здоровых привычек</h3>
+                            <p class="trainer-card__describe">
+                                Маленькие шаги ведут к&nbsp;большим изменениям. Откройте для себя простые и&nbsp;эффективные
+                                методы.
+                            </p>
+                            <img class="trainer-card__img" src="images/trainer/check.png" width="153" height="223"
+                                 alt="Привычки">
+                        </div>
+                    </li>
+                    <li class="trainer-block__item">
+                        <div class="trainer-card trainer-card--black">
+                            <h3 class="trainer-card__title">Доступ к&nbsp;базе знаний</h3>
+                            <p class="trainer-card__describe">
+                                Получите доступ к&nbsp;проверенной информации: статьям, видеоурокам и&nbsp;тренировкам
+                                от&nbsp;экспертов.
+                            </p>
+                            <img class="trainer-card__img" src="images/trainer/data.png" width="165" height="234"
+                                 alt="Базе знаний">
+                        </div>
+                    </li>
+                    <li class="trainer-block__item">
+                        <div class="trainer-card">
+                            <h3 class="trainer-card__title">Поддержка сообщества единомышленников</h3>
+                            <p class="trainer-card__describe">
+                                Вы&nbsp;становитесь частью закрытого клуба, где каждый разделяет ваши цели. Общайтесь,
+                                делитесь успехами, получайте советы и&nbsp;находите мотивацию.
+                            </p>
+                            <img class="trainer-card__img" src="images/trainer/heart.png" width="175" height="220"
+                                 alt="базе знаний">
+                        </div>
+                    </li>
+                    <li class="trainer-block__item">
+                        <div class="subscribe-block">
+                            <p class="subscribe-block__text">
+                                доступно с платной подпиской «оптимальный» и выше
+                            </p>
+                            <button class="btn btn--sub">оформить подписку</button>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section class="start start--second">
+        <div class="container">
+            <div class="start__wrapper">
+                <img class="start__img" src="images/start/second.jpg" srcset="images/start/second@2x.jpg 2x"
+                     width="1920"
+                     height="1100" alt="Фоновое изображение">
+                <h2 class="start__title">
+                    <span class="start__title-text">начни</span>
+                    <span class="start__title-text">питаться</span>
+                    <span class="start__title-text">правильно</span>
+                </h2>
+            </div>
+        </div>
+    </section>
+    <section class="check">
+        <div class="container">
+            <div class="check__wrapper">
+                <div class="check__text">
+                    <h2 class="check__text-title">успей забрать чек-лист</h2>
+                    <div class="check__text-block">
+                        <p class="check__text-describe">
+                            Оставьте свой адрес электронной почты и&nbsp;начните получать полезные советы по&nbsp;правильному
+                            питанию прямо на&nbsp;почту&nbsp;&mdash; совершенно бесплатно!
+                        </p>
+                        <p class="check__text-describe">
+                            Вас ждут простые рекомендации, вкусные идеи и&nbsp;проверенные лайфхаки для здорового образа
+                            жизни.
+                        </p>
+                    </div>
+                    <form class="check__text-form" action="#" method="post">
+                        <div class="custom-input">
+                            <label for="email"></label>
+                            <input class="custom-input__field" id="email" type="email" name="email"
+                                   placeholder="Электронная почта">
+                            <button type="submit" class="custom-input__button" aria-label="Submit form">
+                                <svg class="custom-input__icon" width="16" height="11" aria-hidden="true">
+                                    <use xlink:href="images/sprite.svg#arrow-icon-long"></use>
+                                </svg>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                <ul class="check__blocks blocks">
+                    <li class="blocks__item">
+                        <p class="blocks__text">Энергия</p>
+                    </li>
+                    <li class="blocks__item">
+                        <p class="blocks__text blocks__text--without">Лёгкость</p>
+                    </li>
+                    <li class="blocks__item">
+                        <p class="blocks__text blocks__text--without">старт</p>
+                    </li>
+                    <li class="blocks__item">
+                        <p class="blocks__text">Здоровье</p>
+                    </li>
+                    <li class="blocks__item">
+                        <p class="blocks__text blocks__text--without">Результат</p>
+                    </li>
+                    <li class="blocks__item">
+                        <p class="blocks__text blocks__text--without">Сила</p>
+                    </li>
+                    <li class="blocks__item">
+                        <p class="blocks__text">план</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section class="tariffs">
+        <div class="container">
+            <div class="tariffs__wrapper">
+                <h2 class="tariffs__title">тарифы</h2>
+                <ul class="tariffs__list tariffs-block">
+                    <li class="tariffs-block__item tariffs-block__item--basic">
+                        <div class="tariffs-card">
+                            <h3 class="tariffs-card__title">базовый</h3>
+                            <p class="tariffs-card__price">1299 &#8381</p>
+                            <p class="tariffs-card__price-old">3449 &#8381</p>
+                            <ul class="tariffs-card__included">
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        Персональное недельное меню
+                                    </span>
+                                </li>
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        Списки покупок на&nbsp;каждый день
+                                    </span>
+                                </li>
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        Поддержка по&nbsp;e-mail
+                                    </span>
+                                </li>
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        Советы по&nbsp;замене продуктов
+                                    </span>
+                                </li>
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        Доступ ко&nbsp;всем рецептам
+                                    </span>
+                                </li>
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        2&nbsp;онлайн-разбора питания в&nbsp;месяц
+                                    </span>
+                                </li>
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        Индивидуальный план питания с&nbsp;учётом анализа рациона и&nbsp;здоровья
+                                    </span>
+                                </li>
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        Чек-листы для мотивации и&nbsp;контроля прогресса
+                                    </span>
+                                </li>
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        Приглашение на&nbsp;закрытые вебинары и&nbsp;онлайн-кулинарные мастер-классы
+                                    </span>
+                                </li>
+                            </ul>
+                            <button class="tariffs-card__button btn btn--chocolate" type="button">оформить подписку
+                            </button>
+                            <span class="tariffs-card__discount">-15%</span>
+                        </div>
+                    </li>
+                    <li class="tariffs-block__item tariffs-block__item--premium">
+                        <div class="tariffs-card">
+                            <h3 class="tariffs-card__title">премиум</h3>
+                            <p class="tariffs-card__price">2449 &#8381</p>
+                            <p class="tariffs-card__price-old">3449 &#8381</p>
+                            <ul class="tariffs-card__included">
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        Персональное недельное меню
+                                    </span>
+                                </li>
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        Списки покупок на&nbsp;каждый день
+                                    </span>
+                                </li>
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        Поддержка по&nbsp;e-mail
+                                    </span>
+                                </li>
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        Советы по&nbsp;замене продуктов
+                                    </span>
+                                </li>
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        Доступ ко&nbsp;всем рецептам
+                                    </span>
+                                </li>
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        2&nbsp;онлайн-разбора питания в&nbsp;месяц
+                                    </span>
+                                </li>
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        Индивидуальный план питания с&nbsp;учётом анализа рациона и&nbsp;здоровья
+                                    </span>
+                                </li>
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        Чек-листы для мотивации и&nbsp;контроля прогресса
+                                    </span>
+                                </li>
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        Приглашение на&nbsp;закрытые вебинары и&nbsp;онлайн-кулинарные мастер-классы
+                                    </span>
+                                </li>
+                            </ul>
+                            <button class="tariffs-card__button btn btn--subscribe" type="button">оформить подписку
+                            </button>
+                            <span class="tariffs-card__discount">-15%</span>
+                        </div>
+                    </li>
+                    <li class="tariffs-block__item tariffs-block__item--optimal">
+                        <div class="tariffs-card">
+                            <h3 class="tariffs-card__title">оптимальный</h3>
+                            <p class="tariffs-card__price">1999 &#8381</p>
+                            <p class="tariffs-card__price-old">3449 &#8381</p>
+                            <ul class="tariffs-card__included">
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        Персональное недельное меню
+                                    </span>
+                                </li>
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        Списки покупок на&nbsp;каждый день
+                                    </span>
+                                </li>
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        Поддержка по&nbsp;e-mail
+                                    </span>
+                                </li>
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        Советы по&nbsp;замене продуктов
+                                    </span>
+                                </li>
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        Доступ ко&nbsp;всем рецептам
+                                    </span>
+                                </li>
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        2&nbsp;онлайн-разбора питания в&nbsp;месяц
+                                    </span>
+                                </li>
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        Индивидуальный план питания с&nbsp;учётом анализа рациона и&nbsp;здоровья
+                                    </span>
+                                </li>
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        Чек-листы для мотивации и&nbsp;контроля прогресса
+                                    </span>
+                                </li>
+                                <li class="tariffs-card__included-item">
+                                    <span class="tariffs-card__included-text">
+                                        Приглашение на&nbsp;закрытые вебинары и&nbsp;онлайн-кулинарные мастер-классы
+                                    </span>
+                                </li>
+                            </ul>
+                            <button class="tariffs-card__button btn btn--orange-tariff" type="button">оформить
+                                подписку
+                            </button>
+                            <span class="tariffs-card__discount">-15%</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+</main>
+<footer class="footer">
+    <div class="container">
+        <div class="footer__wrapper">
+            <div class="footer__top">
+                <svg class="footer__icon" width="277" height="112" aria-hidden="true">
+                    <use xlink:href="images/sprite.svg#logo-icon"></use>
+                </svg>
+                <div class="footer__nav">
+                    <div class="footer__main-nav main-nav main-nav--footer">
+                        <ul class="main-nav__list">
+                            <li class="main-nav__item">
+                                <a class="main-nav__link" href="#" aria-label="Советы">
+                                    советы
+                                </a>
+                            </li>
+                            <li class="main-nav__item">
+                                <a class="main-nav__link" href="#" aria-label="Рецепты">
+                                    рецепты
+                                </a>
+                            </li>
+                            <li class="main-nav__item">
+                                <a class="main-nav__link" href="#" aria-label="Индивидуальный подход">
+                                    индивидуальный подход
+                                </a>
+                            </li>
+                            <li class="main-nav__item">
+                                <a class="main-nav__link" href="#" aria-label="Шаблоны">
+                                    шаблоны
+                                </a>
+                            </li>
+                            <li class="main-nav__item">
+                                <a class="main-nav__link" href="#" aria-label="Ценности">
+                                    ценности
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <ul class="footer__social social">
+                        <li class="social__item">
+                            <a class="social__link" href="#" aria-label="Telegram">
+                                <svg class="social__icon" width="19" height="17" aria-hidden="true">
+                                    <use xlink:href="images/sprite.svg#telegram-icon"></use>
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="social__item">
+                            <a class="social__link" href="#" aria-label="Whatsapp">
+                                <svg class="social__icon" width="21" height="21" aria-hidden="true">
+                                    <use xlink:href="images/sprite.svg#whatsapp-icon"></use>
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="social__item">
+                            <a class="social__link" href="#" aria-label="Instagram">
+                                <svg class="social__icon" width="20" height="20" aria-hidden="true">
+                                    <use xlink:href="images/sprite.svg#instagram-icon"></use>
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="social__item">
+                            <a class="social__link" href="#" aria-label="Tik-tok">
+                                <svg class="social__icon" width="19" height="22" aria-hidden="true">
+                                    <use xlink:href="images/sprite.svg#tiktok-icon"></use>
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="social__item">
+                            <a class="social__link" href="#" aria-label="VK">
+                                <svg class="social__icon" width="22" height="14" aria-hidden="true">
+                                    <use xlink:href="images/sprite.svg#vk-icon"></use>
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <ul class="footer__policy">
+                <li class="footer__policy-item">
+                    <a class="footer__policy-link" href="#">
+                        &copy;2024&nbsp;&mdash; Tea room
+                    </a>
+                </li>
+                <li class="footer__policy-item">
+                    <a class="footer__policy-link" href="#">
+                        Privacy Policy
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

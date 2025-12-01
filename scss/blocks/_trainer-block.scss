@@ -1,0 +1,63 @@
+.trainer-block {
+  display: grid;
+  grid-template-columns: 392px 83px 289px 392px;
+  grid-template-rows: repeat(2, 1fr);
+  gap: 30px 20px;
+
+  @media (max-width: 1270px) {
+    grid-template-columns: minmax(261px, 392px) minmax(55px, 83px) minmax(192px, 289px) minmax(261px, 392px);
+  }
+
+  @media (max-width: 910px) {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  &__item {
+
+    &:nth-child(1) {
+      grid-column: span 2;
+
+      @media (max-width: 910px) {
+        order: 1;
+      }
+    }
+
+    &:nth-child(2) {
+
+      @media (max-width: 910px) {
+        order: 2;
+      }
+    }
+
+    &:nth-child(3) {
+
+      @media (max-width: 910px) {
+        order: 3;
+      }
+    }
+
+    &:nth-child(4) {
+
+      @media (max-width: 910px) {
+        order: 5;
+      }
+    }
+
+    &:nth-child(5) {
+      grid-column: span 2;
+
+      @media (max-width: 910px) {
+        order: 4;
+        grid-column: unset;
+      }
+    }
+
+    &:nth-child(6) {
+
+      @media (max-width: 910px) {
+        order: 6;
+        grid-column: span 2;
+      }
+    }
+  }
+}

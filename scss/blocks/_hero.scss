@@ -1,0 +1,137 @@
+.hero {
+  min-height: 955px;
+  position: relative;
+  overflow: hidden;
+
+  &__wrapper {
+    padding: 142px 0 45px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 24px;
+
+    @media (max-width: 1000px) {
+      flex-direction: column;
+      gap: 60px;
+      padding: 190px 0 45px;
+    }
+  }
+
+  &__circle {
+    border-radius: 50%;
+    border: 143px solid $color-sazerac;
+    filter: blur(50px);
+    position: absolute;
+
+    &--small {
+      width: 951px;
+      height: 951px;
+      top: -490px;
+      left: -590px;
+    }
+
+    &--big {
+      width: 1600px;
+      height: 1500px;
+      top: -572px;
+      left: -686px;
+    }
+  }
+
+  &__fon {
+    position: absolute;
+    top: 10%;
+    left: 5%;
+
+    &-img {
+      width: 100%;
+    }
+  }
+
+  &__left {
+    position: relative;
+  }
+
+  &__title {
+    font-family: $ff-poppins;
+    margin: 0 0 50px;
+    font-size: 5rem;
+    line-height: 120%;
+    max-width: 794px;
+
+    @media (max-width: 1600px) {
+      font-size: 4rem;
+      max-width: min-content;
+    }
+
+    @media (max-width: 1200px) {
+      font-size: 3rem;
+    }
+
+    @media (max-width: 1000px) {
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      font-size: 2rem;
+    }
+
+    &-text {
+      font-weight: 400;
+      display: inherit;
+
+      &:not(:last-child) {
+        margin: 0 0 5px;
+      }
+
+      &::first-letter {
+        text-transform: capitalize;
+      }
+
+      &:nth-child(2) {
+        font-weight: 700;
+      }
+    }
+  }
+
+  &__right {
+    position: relative;
+    max-width: 789px;
+    margin: 0 -20px 0 0;
+
+    &::after {
+      content: '';
+      width: 100%;
+      height: 100%;
+      background-image: $color-hero-napkin;
+      border-radius: 500px 0 0 500px;
+      position: absolute;
+      right: 0;
+      top: 0;
+      z-index: -1;
+
+      @media (max-width: 1000px) {
+        border-radius: 500px;
+      }
+    }
+
+    @media (max-width: 1200px) {
+      max-width: 560px;
+    }
+
+    @media (max-width: 1000px) {
+      max-width: 450px;
+    }
+  }
+
+  &__img {
+    width: 100%;
+  }
+
+  &__btn {
+    @media (max-width: 1000px) {
+      display: block;
+      margin: 0 auto;
+    }
+  }
+}
